@@ -1,0 +1,31 @@
+body {
+    background-color: rgb(255, 0, 128);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    nav ul {
+        background-color: rgb(252, 150, 221);
+        list-style: none;
+        width: fit-content;
+
+    
+    }
+    .ancora1 {
+        color: rgb(82, 0, 158);
+
+    }
+    .ancora2 {
+        color: black;
+    }
+    .ancora3 {
+        color: aquamarine;
+    }
+    .ancora4 {
+        color: cornflowerblue;
+    }
+    .ancora5 {
+        color: ivory;
+    }
+}
